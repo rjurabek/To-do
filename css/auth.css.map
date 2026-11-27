@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AACA,AAAA,QAAQ,CAAC;EACL,UAAU,EAAE,KAAK;EACjB,OAAO,EAAE,IAAI;EACb,eAAe,EAAE,MAAM;EACvB,WAAW,EAAE,MAAM;EACnB,UAAU,EAAC,4CAAkE;CAChF",
+    "sources": [
+        "../scss/auth.scss"
+    ],
+    "names": [],
+    "file": "auth.css"
+}

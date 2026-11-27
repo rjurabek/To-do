@@ -1,0 +1,198 @@
+.permissions-card {
+    min-height: 470px;
+    width: 700px;
+    padding: 25px;
+    background: white;
+    display: flex;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 5px 1px #666363;
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        width: 2px;
+        height: 95%;
+        background: #666363;
+        top: 10px;
+        left: 50%;
+        transform: translate(-50%);
+    }
+}
+.user-from {
+    width: 45%;
+    height: 100%;
+}
+.add-group {
+    width: 45%;
+    height: 100%;
+    position: relative;
+    right: -10%;
+}
+.add-group_head,
+.user-from_head {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.2;
+    padding-bottom: 15px;
+}
+
+.card-btn__submit {
+    background: #17a2b8;
+    border: 0;
+    padding: 10px;
+    border-radius: 2px;
+    position: absolute;
+    left: 0%;
+    width: 80px;
+    top: 0%;
+    font-size: 15px;
+    cursor: pointer;
+    color: white;
+    &:nth-child(2n) {
+        left: 75%;
+        width: 100px;
+        top: 87%;
+        transform: translate(-50%, -50%);
+
+    }
+}
+
+.user-from-list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    span {
+        font-size: 15px;
+    }
+}
+.list-btn{
+    border-radius: 15px;
+    padding: 8px;
+    font-size: 12px;
+    outline: none;
+    border: 0;
+    width: 80px;
+    background: red;
+    color: white;
+    &:nth-child(2) {
+        background: #138496;
+    }
+}
+
+.modal {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    .modal-settings {
+        background: white;
+        height: 500px;
+        width: 400px;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        padding: 17px;
+        .card-group {
+            text-align: start;
+            margin: 15px 0;
+            input {
+                margin: 10px 0;
+                display: block;
+                width: 100%;
+                padding: 0.375rem 0.75rem;
+                font-size: 1rem;
+                line-height: 1.5;
+                color: #495057;
+                background-color: #fff;
+                background-clip: padding-box;
+                border: 1px solid #ced4da;
+                border-radius: 0.25rem;
+                transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+            }
+        }
+    }
+    .card-checkboxes {
+        margin-top: 25px;
+        .card-checkboxes_items {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            div {
+                flex-basis: 33%;
+            }
+            label {
+                font-size: 1rem;
+                font-weight: 400;
+            }
+        }
+    }
+}
+.modal{
+    display: none;
+}
+.setting-logo {
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 30px;
+    p {
+        font-weight: 100;
+    }
+}
+
+.modal-drag-and-drop {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 15px;
+    .active,
+    .available {
+        flex-basis: 45%;
+        text-align: center;
+        border: 1px solid black;
+        padding: 10px;
+        .active-list,.available-list{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 90px;
+            li {
+                width: 100%;
+                margin: 5px;
+                text-decoration: none;
+                color: #fff;
+                background: #17a2b8;
+                padding: 0 10px;
+                border-radius: 3px;
+                cursor: pointer;
+            
+            }
+        }
+    }
+}
+.modal-bottoms{
+    position: relative;
+    width: 100%;
+    height: 80px;
+    input{
+        position: absolute;
+        right: 0;
+        bottom: 10px;
+        background: #17a2b8;
+        border: 0;
+        padding: 10px;
+        border-radius: 2px;
+        width: 80px;
+        font-size: 15px;
+        cursor: pointer;
+        color: white;
+        &:nth-child(2n){
+            right: 30%;
+        }
+    }
+}

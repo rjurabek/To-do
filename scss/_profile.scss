@@ -1,0 +1,75 @@
+.card-setting {
+    background: white;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+    box-shadow: 0 4px 5px 1px #666363;
+    padding: 25px;
+    height: 550px;
+    width: 350px;
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+}
+.card-logo p{
+    text-align: center;
+    font-size: 20px;  
+    margin-bottom: 0.5rem;
+    font-family: inherit;
+    font-weight: 500;
+    line-height: 1.2;
+    color: inherit;
+}
+
+.card-group{
+    label {
+        flex-basis: 100%;
+        font-size: 20px;
+        color: #050505;
+    }
+    input{
+        margin: 10px 0;
+        display: block;
+        width: 100%;
+        padding: .375rem .75rem;
+        font-size: 1rem;
+        line-height: 1.5;
+        color: #495057;
+        background-color: #fff;
+        background-clip: padding-box;
+        border: 1px solid #ced4da;
+        border-radius: .25rem;
+        transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+    }
+}
+.card-checkboxes_items{
+    display: flex;
+    flex-wrap: wrap;
+    div{
+        flex-basis: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        input{
+            width: 13%;
+            margin-right: 2px;
+        }
+    }
+}
+.card__submit{
+background: #17a2b8;
+border: 0;
+padding: 10px;
+border-radius: 10px;
+position: relative;
+left: 0px;
+top: 12%;
+font-size: 15px;
+cursor: pointer;
+color: white;
+&:nth-child(2n){
+    left: 100%;
+    transform: translate(-200%);
+}
+}

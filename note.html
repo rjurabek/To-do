@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="fonts/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="note">
+            <div class="note-head">
+                <div class="note-head-title">
+                    <p>Tasks</p>
+                </div>
+                <div class="note-head-data">
+                    <input type="date" name="date" id="date">
+                    <input type="text" name="text" id="text" placeholder="Add note...">
+                    <input type="checkbox" name="checkbox" id="check">
+                    <label for="check" class="note-head-data_lab"></label>
+                    <input type="button" id="addbottom" value="Add note">
+                </div>
+                <div class="notes-head-user">
+                    <img src="images/avatar.png" class="notes-head-user__avatar" alt="avatar">
+                    <!-- <span class="notes-head-user__name" id="userName">Admin</span> -->
+                    <ul class="notes-head-user__links" id="userPages">
+                        <li id="logout">Log out</li>
+                        <li id="profile">My profile</li>
+                        <li id="permision">Permision</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="note-tab">
+                <input type="radio" name="tab" id="all" checked>
+                <input type="radio" name="tab" id="process">
+
+                <div class="notes-tab__element">
+                    <label for="all" class="notes-tab__link">
+                        <span class="far fa-list-alt"></span>
+                        <span>All Tasks</span>
+                    </label>
+                    <label for="process" class="notes-tab__link">
+                        <span class="fas fa-stream"></span>
+                        <span>Category</span>
+                    </label>
+                </div>
+    
+                <div class="note-tab-block" id="noteTabblock">
+                    <div class="notes-tab__item">
+                        <div class="notes-tab__search">
+                            <input type="text" name="search" id="searchtask" placeholder="Search...">
+                        </div>
+
+                        <ul class="notes-tab__list">
+
+                        </ul>
+                    </div>
+
+                    <div class="notes-tab__item">
+                        <div class="notes-tab__inner" id="categoryItemsBlock">
+                            <div class="notes-tab__category">
+                                <p class="notes-tab__category-title">In process</p>
+                                <ul class="notes-tab__category-list" id="processNotes" data-block='process'>
+                                </ul>
+                            </div>
+                            <div class="notes-tab__category">
+                                <p class="notes-tab__category-title">Important</p>
+                                <ul class="notes-tab__category-list" id="importantNotes" data-block='important'></ul>
+                            </div>
+                            <div class="notes-tab__category">
+                                <p class="notes-tab__category-title">Done</p>
+                                <ul class="notes-tab__category-list" id="doneNotes" data-block='done'></ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    </div>
+    <div class="note-tab_back">
+        <div class="note-tab_change">
+            <input type="date" name="changedate" id="changedate">
+            <input type="text" name="changer" id="changer" placeholder="Add text to change">
+            <div class="changebtn">save</div>
+            <div class="removebtn">remove</div>
+        </div>
+    </div>
+    
+</body>
+<script type="module" src="/js/note.js"></script>
+
+</html>

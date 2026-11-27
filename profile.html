@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="wrapper bg">
+        <div class="card-setting">
+            <div class="card-logo">
+                <p>Settings</p>
+            </div>
+            <form action="#" class="card__form">
+                
+                <div class="card-group">
+                    <label for="login">Login</label>
+                    <input type="text" class="form-control" id="login" aria-describedby="emailHelp" placeholder="">
+                </div>
+                <div class="card-group">
+                    <label for="password">Password</label>
+                    <input type="password" class="form-control" id="password" placeholder="">
+                </div>
+                <div class="card-group confirm-group">
+                    <label for="confirm">Confirm password</label>
+                    <input type="password" class="form-control" id="confirm" placeholder="">
+                </div>
+                <div class="card-group card-checkboxes">
+                    <div class="card-checkboxes_items">
+            
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="generate"><label
+                                for="generate">Generate</label>
+                        </div>
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="showPassword"><label
+                                for="showPassword">Show
+                                password</label>
+                        </div>
+                    </div>
+                </div>
+
+                
+            <button type="button" id="exite" class="card__submit">Exit</button>
+            <button type="button" id="save" class="card__submit">Save</button>
+            </form>
+        </div>
+    </div>
+
+
+</body>
+<script type="module" src="/js/profile.js"></script>
+</html>

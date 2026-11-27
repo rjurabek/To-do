@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="wrapper bg">
+        <div class="permissions-card">
+            <div class="user-from">
+                <div class="user-from_head">
+                    <p>User list</p>
+                </div>
+                <div class="user-from_list">
+
+                </div>
+            </div>
+            <div class="add-group">
+                <div class="add-group_head">Add new user</div>
+                <div class="card-group">
+                    <label for="login">Login</label>
+                    <input type="text" class="form-control" id="login" aria-describedby="emailHelp" placeholder="">
+                </div>
+                <div class="card-group">
+                    <label for="password">Password</label>
+                    <input type="password" class="form-control" id="password" placeholder="">
+                </div>
+                <div class="card-group confirm-group">
+                    <label for="confirm">Confirm password</label>
+                    <input type="password" class="form-control" id="confirm" placeholder="">
+                </div>
+                <div class="card-group card-checkboxes">
+                    <div class="card-checkboxes_items">
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="generate"><label
+                                for="generate">Generate</label>
+                        </div>
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="showPassword"><label
+                                for="showPassword">Show
+                                password</label>
+                        </div>
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="makeAdmin"><label
+                                for="makeAdmin">Make
+                                admin</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-buttons">
+                <button id="exite" class="card-btn__submit">Back</button>
+                <button id="addUserbtn" class="card-btn__submit">Add user</button>
+            </div>
+        </div>
+        <div class="modal">
+            <div class="modal-settings">
+                <div class="setting-logo">
+                    <p>Settings</p>
+                </div>
+                <div class="card-group">
+                    <label for="modal-login">Login</label>
+                    <input type="text" class="form-control" id="modal-login" aria-describedby="emailHelp" placeholder="">
+                </div>
+                <div class="card-group">
+                    <label for="modal-password">Password</label>
+                    <input type="password" class="form-control" id="modal-password" placeholder="">
+                </div>
+
+                <div class="card-checkboxes">
+                    <div class="card-checkboxes_items">
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="modal-generate"><label
+                                for="modal-generate">Generate</label>
+                        </div>
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="modal-showPassword"><label
+                                for="modal-showPassword">Show
+                                password</label>
+                        </div>
+                        <div>
+                            <input class="card-check-input" type="checkbox" value="" id="modal-makeAdmin"><label
+                                for="modal-makeAdmin">Make
+                                admin</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-drag-and-drop">
+                    <div class="active ">
+                        <p>Active</p>
+                        <ul class="active-list rule-list" id="active-list">
+                            <!-- <li class="canAdd">Can add</li>
+                            <li class="canEdit">Can edit</li>
+                            <li class="canDelete">Can delete</li> -->
+                        </ul>
+                    </div>
+                    <div class="available">
+                        <p>Available</p>
+                        <ul class="available-list rule-list" id="available-list">
+    
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="modal-bottoms">
+                    <input type="button" class="modal-save-btn"    id="modal-save" value="Save">
+                    <input type="button" class="modal-exite-btn" id="modal-exite" value="Exite">
+                </div>
+            </div>
+        </div>
+
+        <script type="module" src="/js/permision.js"></script>
+</body>
+
+</html>

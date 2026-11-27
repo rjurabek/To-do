@@ -1,0 +1,100 @@
+.bg{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(29deg, white, #98f3f3);
+}
+.auth {
+    background: white;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+    box-shadow: 0 4px 5px 1px #666363;
+    padding: 25px;
+    height: 350px;
+    width: 300px;
+    display: flex;
+    justify-content:end;
+    flex-direction: column;
+}
+.auth-logo {
+    img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        position: absolute;
+        top: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+.auth__form {
+    .form-group{
+        label {
+            flex-basis: 100%;
+            font-size: 20px;
+            color: #838384;
+        }
+        input {
+            display: block;
+            width: 100%;
+            padding: 10px 10px;
+            font-size: 15px;
+            line-height: 1.5;
+            color: #495057;
+            background-color: #fff;
+            border: 1px outset #ff8800;
+            border-radius: 10px;
+            margin:10px 0;
+        }
+    }
+.form-checkboxes_items{
+    display: flex;
+    flex-wrap: wrap;
+    div{
+        flex-basis: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        input{
+            width: 13%;
+            margin-right: 2px;
+        }
+    }
+}
+
+    #signIn,
+    #signUp {
+        background: #ff8800;
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 15px;
+        font-size: 15px;
+        margin: 15px 0px;
+        color: white;
+        cursor: pointer;
+    }
+    #register,
+    #logInBtn{
+        text-decoration: underline;
+        font-size: 17px;
+        color: rgb(6, 165, 223);
+        cursor: pointer;
+    }
+
+    .confirm-group{
+        display: none;
+    }
+
+    .form-checkboxes{
+        display: none;
+    }
+    #signUp,
+    #logInBtn{
+        display: none;
+    }
+}
+
